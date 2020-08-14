@@ -21,7 +21,7 @@ alloc arr = Array(1, 2, 3, 4, 5);
 print(arr -> 2);
 ```
 
-## 배열 접근
+## 배열 수정할 수 있는 값 가져오기
 구조
 ```
 use arrName -> num
