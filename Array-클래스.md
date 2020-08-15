@@ -1,3 +1,6 @@
+## 용도
+배열/리스트로 활용 가능
+
 ## Array클래스 생성자
 구조  
 ```
@@ -31,4 +34,21 @@ use arrName -> num
 ```
 alloc arr = Array(1, 6, 3, 4, 5);
 use arr -> 1 = 2;
+```
+
+## 멤버 함수
+
+구조
+```
+# Array를 출력 (반환: 없음)
+<Array 클래스>:print(void);
+
+# 크기를 조절 (반환: <Array 클래스>)
+<Array 클래스>:resize(Array 크기)
+```
+
+예시
+```
+alloc arr = Array(void):resize(100); #100개짜리 배열 생성
+arr:print(void); # [0, 0, ..., 0] 출력
 ```
