@@ -6,8 +6,8 @@
 
 예시
 ```
-alloc n = 1;
-print("Hello, World! ", n);
+alloc con = Pack("ConIO");
+con:print("Hello, World! ", 1);
 
 #결과: Hello, World! 1
 ```
