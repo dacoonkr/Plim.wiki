@@ -40,15 +40,15 @@ use arr -> 1 = 2;
 
 구조
 ```
-# Array를 출력 (반환: 없음)
-<Array 클래스>:print(void);
+# Array의 길이 계산 (반환: int)
+<Array 클래스>:size(void);
 
-# 크기를 조절 (반환: <Array 클래스>)
+# Array의 크기 조절 (반환: <Array 클래스>)
 <Array 클래스>:resize(Array 크기)
 ```
 
 예시
 ```
 alloc arr = Array(void):resize(100); #100개짜리 배열 생성
-arr:print(void); # [0, 0, ..., 0] 출력
+Pack("ConIO"):printf("%v", arr.size(void)); #결과: 100
 ```
